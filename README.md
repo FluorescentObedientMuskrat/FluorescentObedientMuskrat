@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello world, I'm FluorescentObedientMuskrat 👋
 
-<!--
-**FluorescentObedientMuskrat/FluorescentObedientMuskrat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · R
 
-Here are some ideas to get you started:
+> Sup, I'm a software developer. Never far from cooking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Rust & Linux, C, HTML & CSS, PHP, Java & Kotlin, Julia.
+
+**What do you do?**
+I'm a product engineer. Code. Coffee. Repeat. Based in Cali, Colombia.
+
+**What do you do outside of code?**
+Enjoys cycling. Always up for a good book recommendation.
